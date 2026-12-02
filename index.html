@@ -301,10 +301,6 @@ h3.sub{font-family:"Source Serif 4",serif;font-size:26px;font-weight:600;color:v
 .tag{font-size:15px;font-weight:500;padding:6px 14px;border-radius:999px;background:var(--accent-bg);color:var(--blue)}
 
 /* News timeline */
-.news-grid{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:start}
-.news-photo{position:sticky;top:calc(var(--nav-h) + 24px)}
-.news-photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 15%;border-radius:12px;box-shadow:0 10px 30px rgba(13,31,60,.14)}
-.news-photo figcaption{font-size:15px;color:var(--subtle);margin-top:12px;line-height:1.5}
 .timeline{list-style:none;position:relative;margin-left:8px}
 .timeline::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:2px;background:var(--line)}
 .timeline li{position:relative;padding:0 0 26px 32px;display:grid;grid-template-columns:110px 1fr;gap:16px}
@@ -329,6 +325,12 @@ h3.sub{font-family:"Source Serif 4",serif;font-size:26px;font-weight:600;color:v
 .e-list{list-style:none}
 .e-list li{position:relative;padding-left:20px;margin-bottom:6px;color:var(--muted)}
 .e-list li::before{content:"";position:absolute;left:2px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.s-head{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:600;color:var(--navy);margin-bottom:14px}
+.s-head i{width:40px;height:40px;border-radius:10px;background:var(--accent-bg);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.skills .tags{margin-top:0}
 
 /* Research cards */
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -371,8 +373,7 @@ footer a{color:#fff}
   .portrait{max-width:240px}
   .cards{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr 1fr}
-  .news-grid{grid-template-columns:1fr;gap:36px}
-  .news-photo{position:static;max-width:320px}
+  .skills{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
   :root{--nav-h:auto}
@@ -397,6 +398,7 @@ footer a{color:#fff}
   .logos{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:10px}
   .logo-box{width:150px;height:84px;padding:10px 12px}
   .contact-grid{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr}
   .pub,.card{padding:20px}
 }
 </style>
@@ -411,6 +413,7 @@ footer a{color:#fff}
       <li><a href="#news">News</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -465,7 +468,6 @@ footer a{color:#fff}
   <div class="wrap">
     <h2>News and activities</h2>
     <p class="lead">Recent talks, meetings, and milestones</p>
-    <div class="news-grid">
     <ul class="timeline">
       <li class="highlight"><div class="t-date">Nov 2026</div><div class="t-text">Gave an <strong>oral presentation at the 19th European Public Health Conference (EPH 2026)</strong> in Bilbao, Spain, on a systematic review for a <a href="https://doi.org/10.1093/eurpub/ckag169.123" target="_blank" rel="noopener">WHO global health literacy assessment tool for adolescents</a>. Two further abstracts I co-authored were also published in the conference proceedings.</div></li>
       <li><div class="t-date">Apr 2026</div><div class="t-text">Took part in the <strong>Global Forum of WHO Collaborating Centres</strong> in Lyon, France.</div></li>
@@ -477,11 +479,6 @@ footer a{color:#fff}
       <li><div class="t-date">Sep 2025</div><div class="t-text">Abstract on mammography screening participation in Bavaria during COVID-19 presented at the <strong>DGEpi Annual Conference</strong>, Münster.</div></li>
       <li><div class="t-date">2023</div><div class="t-text">Awarded the <strong>DAAD Scholarship</strong>, a competitive award from the German Academic Exchange Service.</div></li>
     </ul>
-    <figure class="news-photo">
-      <img src="assets/images/Mohanad-Alyousefy-WHO-Forum-web.jpg" alt="Mohanad Alyousefy at the Global Forum of WHO Collaborating Centres in Lyon, France, April 2026" width="640" height="1105" loading="lazy">
-      <figcaption>At the Global Forum of WHO Collaborating Centres, Lyon, April 2026</figcaption>
-    </figure>
-    </div>
   </div>
 </section>
 
@@ -573,6 +570,36 @@ footer a{color:#fff}
         <ul class="e-list">
           <li>Five-year medical degree with a foundation in oral pathology, pharmacology, epidemiology, and research methodology.</li>
         </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">Methods and expertise</p>
+    <div class="skills">
+      <div class="card">
+        <div class="s-head"><i class="fa-solid fa-layer-group"></i>Evidence synthesis</div>
+        <div class="tags"><span class="tag">Systematic reviews</span><span class="tag">Meta-analysis</span><span class="tag">Literature searching</span><span class="tag">Scientific reporting</span></div>
+      </div>
+      <div class="card">
+        <div class="s-head"><i class="fa-solid fa-chart-line"></i>Epidemiology and statistics</div>
+        <div class="tags"><span class="tag">R</span><span class="tag">Joinpoint regression</span><span class="tag">Regression discontinuity design</span><span class="tag">Cancer registry data</span><span class="tag">Large-scale datasets</span></div>
+      </div>
+      <div class="card">
+        <div class="s-head"><i class="fa-solid fa-comments"></i>Qualitative research</div>
+        <div class="tags"><span class="tag">Thematic analysis</span><span class="tag">Questionnaire-based studies</span></div>
+      </div>
+      <div class="card">
+        <div class="s-head"><i class="fa-solid fa-heart-pulse"></i>Public health</div>
+        <div class="tags"><span class="tag">Health literacy</span><span class="tag">Adolescent health</span><span class="tag">Cancer screening</span><span class="tag">Prevention and health promotion</span></div>
+      </div>
+      <div class="card">
+        <div class="s-head"><i class="fa-solid fa-chalkboard-user"></i>Teaching and clinical</div>
+        <div class="tags"><span class="tag">Clinical supervision</span><span class="tag">Dental education</span><span class="tag">Dental surgery (BDS)</span></div>
       </div>
     </div>
   </div>
