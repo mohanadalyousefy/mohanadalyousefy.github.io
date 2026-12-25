@@ -247,6 +247,9 @@
 }
 </script>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>*{box-sizing:border-box}html{--ink:#11233b;--blue:#174bb9;--paper:#f8f7f3;--line:#cbd1d7;--gray:#43556a;scroll-behavior:smooth;scroll-padding-top:82px}
 body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 Arial,sans-serif}a{color:inherit;text-underline-offset:5px}a:hover,summary:hover{color:var(--blue)}:focus-visible{outline:3px solid #e89229;outline-offset:5px}p,h1,h2,h3,ul,figure{margin:0}ul{padding:0;list-style:none}button,summary{cursor:pointer}button{color:inherit;background:none;border:0;font:inherit}.wrap{width:min(1120px,88%);margin:auto}header{background:var(--paper);position:sticky;top:0;z-index:5}nav,nav div,.actions,.filters,.links,.bar{display:flex;align-items:center;gap:30px}nav,.bar{justify-content:space-between}nav{height:80px;border-bottom:1px solid var(--line);font-size:15px}nav a,.actions a,.links a{text-decoration:none}.mark{font:bold 33px Georgia;letter-spacing:-3px}.mark b,.kicker,.num,.p-meta,.t-date,.org,.actions a+ a{color:var(--blue)}nav div a:last-child{border:1px solid var(--ink);padding:7px 17px;border-radius:4px}nav button{display:none}
 .hero{display:grid;grid-template-columns:55% 36%;justify-content:space-between;align-items:center;padding:64px 0 72px}figure{position:relative;isolation:isolate}figure:before{content:'';position:absolute;inset:18px -18px -18px 18px;border:1px solid #91a6c5;z-index:-1}figure img{display:block;width:100%;aspect-ratio:4/5.15;object-fit:cover;object-position:center 10%}
@@ -300,6 +303,36 @@ footer .email{font:500 17px/1.5 Arial,sans-serif}
 #copyEmail{border:1px solid #90b4d6;border-radius:6px;color:white;font:15px Arial;padding:10px 14px}
 #copyEmail:hover{background:#1d4e89}#copyStatus{font-size:14px;color:#d4dfed}
 @media(max-width:760px){h1{font-size:clamp(27px,7.5vw,40px)}.hero p{font-size:15px;max-width:none}.hero{padding-block:30px}footer .email{font-size:16px}}
+
+/* Original type system and shared spacing */
+:root{--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Source Serif 4",Georgia,serif}
+body,button,.kicker,.num,.p-meta,.t-date,footer .email,#copyEmail{font-family:var(--sans)}
+body{line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,.mark{font-family:var(--serif);font-weight:600;letter-spacing:normal}
+.mark{font-size:19px}
+h1{font-size:clamp(34px,3.8vw,44px);line-height:1.12;margin:10px 0 16px}
+h2{font-size:31px;line-height:1.22}
+h3,.title,.p-title{font:600 20px/1.35 var(--sans);letter-spacing:normal}
+.p-title{font-size:18px}
+.kicker,.num,.p-meta,.t-date{letter-spacing:.07em}
+.kicker{font-size:13px}
+nav a,.org{font-weight:500}
+.wrap{max-width:1016px}
+.hero p{line-height:1.62;max-width:68ch}
+.hero p+p{margin-top:14px}
+.hero .actions{margin-top:22px}
+section{padding:52px 0}
+.bar{margin-bottom:24px}
+.bar a{padding-right:0}
+.methods{gap:26px 48px}
+.methods div{display:flex;flex-direction:column;padding-top:18px}
+.methods p{margin:7px 0 14px}
+.methods .tech{margin:auto 0 0;line-height:1.45}
+summary{padding:18px 0}
+.row{padding:24px 0}
+.row .org{margin:3px 0 8px}
+@media(min-width:761px){.hero{grid-template-columns: min(28%,280px) minmax(0,1fr);gap:clamp(32px,4.4vw,56px);align-items:start;padding:48px 0}.hero figure img{aspect-ratio:4/5;object-position:50% 8%;border-radius:12px}}
+@media(max-width:760px){.hero{padding:28px 0}.hero figure{margin-bottom:18px}.kicker{font-size:11px}h1{font-size:clamp(26px,8.4vw,34px);margin:8px 0 14px}h2{font-size:26px}h3,.title{font-size:18px}.mark{font-size:17px}.bar{gap:10px;margin-bottom:18px}section{padding:36px 0}.methods{gap:20px}.inside{margin-bottom:20px}.hero p{max-width:none}}
 </style></head>
 <body id="about"><header><nav class="wrap" aria-label="Main"><a class="mark" href="#about" aria-label="Mohanad Alyousefy home">Mohanad Alyousefy</a><button aria-controls="menu" aria-expanded="false">Menu ☰</button><div id="menu"><a href="#skills">Expertise</a><a href="#research">Projects</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#contact"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5H22V19H2Z M2 6L12 13L22 6"></path></svg>Contact</a></div></nav></header>
 <main><div class="hero wrap"><div><div class="kicker">Health scientist &nbsp; / &nbsp; Munich, Germany</div><h1>Mohanad Alyousefy</h1><p>I am a health scientist with a clinical background in dentistry. My work combines epidemiology and evidence synthesis to study cancer prevention and health literacy.</p><p>As a Research Associate at the <a href="https://www.hs.mh.tum.de/en/healthliteracy/who-collaborating-centre-for-health-literacy/" target="_blank" rel="noopener">World Health Organization (WHO) Collaborating Centre for Health Literacy</a> at the Technical University of Munich, I lead two evidence reviews. One informs standards for adolescent health literacy. The other supports the development of a tool to assess these skills across countries.</p><div class="actions"><a class="primary" href="#research">View projects<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3V21M4 13L12 21L20 13"></path></svg></a><a href="https://www.linkedin.com/in/mohanadalyousefy/"><span class="linkedin" aria-hidden="true">in</span>LinkedIn</a><a href="#publications"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"></path></svg>Publications</a></div></div><figure><img src="assets/images/Mohanad-Alyousefy.jpg" alt="Mohanad Alyousefy"></figure></div>
