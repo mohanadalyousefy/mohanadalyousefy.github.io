@@ -367,6 +367,14 @@ main{overflow-wrap:anywhere}
 .prefs label span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .prefs .moon,html[data-mode=dark] .prefs .sun{display:none}
 html[data-mode=dark] .prefs .moon{display:block}
+@media(max-width:760px){
+.hero figure{align-self:center;margin-inline:auto}
+.hero>div{width:100%}
+.hero h1,.hero .kicker{text-align:center}
+.hero .kicker,.hero .profiles{justify-content:center}
+.hero .kicker:before{display:none}
+.hero p{text-align:left}
+}
 </style><script>
 const root=document.documentElement
 const systemDark=window.matchMedia?.('(prefers-color-scheme: dark)')
